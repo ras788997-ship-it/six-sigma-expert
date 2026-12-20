@@ -11,25 +11,40 @@
 
 Check Six Sigma exercises against the source, recalculate quality metrics, review FMEA ratings and plan a shop-floor investigation. Start with a question or attach an exercise, table or answer key you have permission to share.
 
-## 下载与安装 · Download and install
+## 一句话安装 · Install from GitHub
 
-选择一个客户端即可。请使用下表中的 ZIP。GitHub 自动生成的 “Source code” 归档只包含介绍页和图标。
+把下面这句话发给支持从 GitHub 安装技能的 AI 客户端。无需手动下载或解压。
 
-Pick one ZIP below. GitHub’s automatic “Source code” archives contain the landing page and icon only.
+```text
+请帮我从 https://github.com/ras788997-ship-it/six-sigma-expert 安装 six-sigma-expert 技能，安装后确认能识别它。
+```
 
-| 客户端 · Platform | 安装包 · Download | 安装方法 · Install |
-| --- | --- | --- |
-| WorkBuddy | [WorkBuddy ZIP](https://github.com/ras788997-ship-it/six-sigma-expert/releases/download/v0.4.0/six-sigma-expert-workbuddy-0.4.0.zip) | 技能 → 添加技能 → 上传技能。Upload the ZIP from the Skills menu. |
-| 豆包工作 · Doubao Work | [Doubao Work ZIP](https://github.com/ras788997-ship-it/six-sigma-expert/releases/download/v0.4.0/six-sigma-expert-doubao-0.4.0.zip) | 我的技能 → 新建 → 上传技能。Upload the ZIP from My Skills. |
-| Codex | [Codex ZIP](https://github.com/ras788997-ship-it/six-sigma-expert/releases/download/v0.4.0/six-sigma-expert-codex-0.4.0.zip) | 解压后把 `six-sigma-expert` 文件夹放到 `~/.agents/skills/`，新开会话输入 `$six-sigma-expert`。Extract the folder to `~/.agents/skills/` and start a new session. |
+For AI clients that support GitHub skill installation, paste this message into the chat.
 
-如果已有同名技能，请先备份。安装后可以用中文或英文提问。  
-Back up any previous installation first. Ask in Chinese or English.
+```text
+Please install the six-sigma-expert skill from https://github.com/ras788997-ship-it/six-sigma-expert and verify that it is discoverable.
+```
+
+**Codex** 可直接给出 [技能目录](https://github.com/ras788997-ship-it/six-sigma-expert/tree/main/skills/six-sigma-expert)。如果安装器要求指定路径，使用 `skills/six-sigma-expert`。
+
+```text
+请用 $skill-installer 安装 https://github.com/ras788997-ship-it/six-sigma-expert/tree/main/skills/six-sigma-expert
+```
+
+**终端 · Terminal**　使用 [Skills CLI](https://skills.sh/docs/cli) 时，只要提供仓库名，按提示选择客户端即可。With the Skills CLI, use the repository name and select your agent.
+
+```sh
+npx skills add ras788997-ship-it/six-sigma-expert
+```
+
+安装后新开对话，试试下方问题。如果已有同名的自用版，请保留原配置。仅支持文件导入的客户端可使用 [备用安装包](https://github.com/ras788997-ship-it/six-sigma-expert/releases/tag/v0.4.0)。
+
+Start a new chat and try the example below. Keep any existing custom installation. Clients that only accept file imports can use the [release packages](https://github.com/ras788997-ship-it/six-sigma-expert/releases/tag/v0.4.0).
 
 **轻量版 · Lite edition**  
-分析由你正在使用的 AI 客户端完成，无需另外配置密钥。安装包只含简要任务说明和必要的展示信息，不包含作者的详细审核规则、开发脚本或原始资料库。效果取决于客户端模型和可读取的材料。
+分析由你正在使用的 AI 客户端完成，无需另外配置密钥。技能目录只含简要任务说明和必要的展示信息，不包含作者的详细审核规则、开发脚本或原始资料库。效果取决于客户端模型和可读取的材料。
 
-Your AI client performs the analysis. No additional API key is required. The download contains short task instructions and display metadata. The author’s detailed review rules, development tools and source library remain private. Results depend on the model and accessible documents.
+Your AI client performs the analysis. No additional API key is required. The skill directory contains short task instructions and display metadata. The author’s detailed review rules, development tools and source library remain private. Results depend on the model and accessible documents.
 
 ## 试一试 · Try it
 

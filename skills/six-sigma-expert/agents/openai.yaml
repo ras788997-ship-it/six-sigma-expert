@@ -1,0 +1,4 @@
+interface:
+  display_name: "Six Sigma Review and Quality Analysis · 六西格玛纠错与质量分析"
+  short_description: "核对原文与统计指标，审核 FMEA 评分，设计现场验证步骤"
+  default_prompt: "请用 $six-sigma-expert 核对这道题，标出原文依据，独立计算并说明结论成立的条件。"
